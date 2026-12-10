@@ -1,0 +1,12 @@
+{
+  "name": "crew",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shared exercise project for the AI-Native Software Engineering with Claude Code course (company-scale edition).",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "test:backend": "npm run test --prefix backend"
+  }
+}
