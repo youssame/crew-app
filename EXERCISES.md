@@ -1,19 +1,35 @@
 # Exercises
 
-One repo, nine branches. For each part of the course, create a branch
-named as shown, do the task with Claude Code, commit, and (if you're set
-up with a remote) open a pull request so the group can look at real
-diffs together.
+One repo, one branch per topic. For each part of the course, create a
+branch named as shown, do the task with Claude Code, commit, and (if
+you're set up with a remote) open a pull request so the group can look
+at real diffs together. Branch names are topic-based on purpose, not
+numbered -- the course's part order can change without this file going
+stale.
 
 ```
-git checkout -b part1-governance-yourname
+git checkout -b governance-yourname
 ```
 
 ---
 
-### Part 1 -- Governance manifest
+### Organization settings
 
-Branch: `part1-governance-<yourname>`
+Branch: `org-settings-<yourname>`
+
+Imagine you're the organization's first AI admin, about to let the team
+start using an AI assistant on this project. Write
+`docs/ORG-SETTINGS-NOTES.md`: the three organization-wide settings you'd
+check or enable before anyone opens an assistant on this repo (for
+example: who counts as an Owner, whether network access is restricted,
+which connectors or capabilities are enabled). Everything in the other
+exercises below assumes someone already did this.
+
+---
+
+### Governance manifest
+
+Branch: `governance-<yourname>`
 
 Open `.ai-policy.yml`. It's missing a guard. Find the one file in this
 project where a quiet, confidently-wrong AI edit would cost real money if
@@ -21,9 +37,9 @@ nobody had to review it first, and add the guard that's missing.
 
 ---
 
-### Part 2 -- Deploying through a managed platform
+### Deploying through a managed platform
 
-Branch: `part2-deployment-<yourname>`
+Branch: `deployment-<yourname>`
 
 Read `docs/deployment-personal-key.md` and `docs/deployment-managed-platform.md`.
 Write `docs/DEPLOYMENT-DECISION.md`: which option would you pick for a
@@ -31,9 +47,9 @@ project like this one, and why. Three sentences is enough.
 
 ---
 
-### Part 3 -- Permissions
+### Permissions
 
-Branch: `part3-permissions-<yourname>`
+Branch: `permissions-<yourname>`
 
 Open `config/permissions.yml`. All three roles currently have every
 capability. Scope each one down to the smallest set that actually gets
@@ -41,9 +57,9 @@ its job done.
 
 ---
 
-### Part 4 -- Token and usage limits
+### Token and usage limits
 
-Branch: `part4-limits-<yourname>`
+Branch: `limits-<yourname>`
 
 Read `docs/usage-report.json`. Work out the rough order of magnitude of
 daily token spend for this project, then fill in `config/usage-limits.yml`
@@ -51,9 +67,9 @@ with at least one cost limit and one blast-radius limit.
 
 ---
 
-### Part 5 -- Skills
+### Skills
 
-Branch: `part5-skills-<yourname>`
+Branch: `skills-<yourname>`
 
 Read the example in `ai-config/skills/add-api-endpoint.md`. Write a second
 skill file in the same folder for a different recurring task in this repo
@@ -62,9 +78,9 @@ shift).
 
 ---
 
-### Part 6 -- Collaboration
+### Collaboration
 
-Branch: `part6-collaboration-<yourname>`
+Branch: `collaboration-<yourname>`
 
 Read both files in `docs/rules-conflict/`. They genuinely disagree. Write
 `docs/rules-conflict/RESOLVED.md` with the one rule the whole team should
@@ -72,9 +88,9 @@ follow, and a sentence on how you'd propose it.
 
 ---
 
-### Part 7 -- Understanding the system
+### Understanding the system
 
-Branch: `part7-explore-<yourname>`
+Branch: `explore-<yourname>`
 
 Without changing any code, ask your AI assistant to explore `backend/src/`
 and explain how a request to create a shift flows from the API down to
@@ -83,9 +99,9 @@ in your own words, after checking it against the actual code.
 
 ---
 
-### Part 8 -- Legacy and existing codebases
+### Legacy and existing codebases
 
-Branch: `part8-legacy-<yourname>`
+Branch: `legacy-<yourname>`
 
 `backend/src/services/payCalculator.js` is this project's legacy module:
 real business rules, thin tests (see `backend/test/payCalculator.test.js`).
@@ -96,7 +112,7 @@ behavior for a weekend + overtime shift. Only then add the new rule.
 
 ---
 
-### Part 9 -- Review as a team practice
+### Review as a team practice
 
 Branch: `exercise/review-diff` (already created for you, don't merge it)
 
