@@ -1,8 +1,0 @@
-{
-  "note": "Mock daily usage data for the Part 4 exercise -- not real billing data.",
-  "model": "Model A",
-  "pricePerMillionInputTokens": 3,
-  "averageTokensPerRequest": 2000,
-  "engineersOnThisProject": 6,
-  "averageRequestsPerEngineerPerDay": 40
-}
