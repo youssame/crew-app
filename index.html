@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crew — Shift Scheduling</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="page-header">
+  <div class="wrap">
+    <h1>Crew</h1>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2>Team</h2>
+    <div id="employee-list" class="card-grid"></div>
+  </section>
+
+  <section>
+    <h2>Shifts</h2>
+    <div class="table-card">
+      <table>
+        <thead>
+          <tr><th>Employee</th><th>Date</th><th>Time</th><th>Pay</th></tr>
+        </thead>
+        <tbody id="shift-table-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Add a shift</h2>
+    <form id="shift-form" class="card form-card">
+      <div class="field">
+        <label for="shift-employee">Employee</label>
+        <select id="shift-employee" name="employeeId" required></select>
+      </div>
+      <div class="field">
+        <label for="shift-date">Date</label>
+        <input id="shift-date" name="date" type="date" required>
+      </div>
+      <div class="field">
+        <label for="shift-start">Start</label>
+        <input id="shift-start" name="startTime" type="time" required>
+      </div>
+      <div class="field">
+        <label for="shift-end">End</label>
+        <input id="shift-end" name="endTime" type="time" required>
+      </div>
+      <button type="submit">Add shift</button>
+    </form>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p>Crew &mdash; AI-Native Software Engineering with Claude Code, At Company Scale.</p>
+</footer>
+
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
